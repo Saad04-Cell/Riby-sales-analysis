@@ -7,7 +7,10 @@ Excel sales analysis for the Riby Data
 [Riby sales dashboard]
 <img width="849" height="758" alt="Screenshot 2026-12-22 214827" src="https://github.com/user-attachments/assets/fe627d37-7c9b-400c-a36c-ed24c70544d5" />
 
+## Project files
 
+- [Excel workbook with pivot tables and dashboard (Google Drive)](https://docs.google.com/spreadsheets/d/1qCr_MFTomzqmBYT0rCkvnAL4YybQr_aS/edit?usp=sharing&ouid=117451302952684760268&rtpof=true&sd=true)
+- [Presentation (PDF)](presentation/Riby_Investment_Priorities.pdf)
 
 ## The business question
 
