@@ -73,4 +73,4 @@ riby-sales-analysis/
 
 Built by **Saad Khadijat Oluwatoyin** as part of the 3MTT x DeepTech Ready mentorship (mentor from WESOnline), Advanced Data Analysis and Visualization.
 
-LinkedIn: [add your link]
+LinkedIn: [https://www.linkedin.com/posts/saad-khadijat-a39a6b271]
